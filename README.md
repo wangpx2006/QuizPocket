@@ -1,6 +1,6 @@
 # 口袋刷题 QuizPocket
 
-手机和电脑都能用的离线刷题 PWA。无账号、后台、AI 服务或第三方运行依赖。当前演示版内置 12 道原创计算题，正式课程题库待授权。
+手机和电脑都能用的离线刷题 PWA。无账号、后台、AI 服务或第三方运行依赖。当前版本内置 3431 道题和解析，涵盖病理学、病理生理学和药理学共 82 章。仅供课程复习。
 
 ## 开始使用
 
@@ -18,11 +18,11 @@
     node build.mjs
     python -m http.server 18763 --bind 127.0.0.1 --directory dist
 
-打开 http://127.0.0.1:18763/ 。不要双击 HTML。运行 node --test 检查组卷、记录及打包规则。浏览器回归另需安装 Python Playwright 和 Chromium，在默认示例构建后运行 python smoke.py。
+打开 http://127.0.0.1:18763/ 。不要双击 HTML。运行 node --test 检查组卷、记录及打包规则。浏览器回归另需安装 Python Playwright 和 Chromium，在默认医学题库构建后运行 python smoke.py。
 
 ## 维护题库
 
-执行 node build.mjs path/to/bank.json 可单独换库。格式见题库仓 demo.json，打包器仅收录状态 active、reviewed 为 true、distribution 为 approved 且有授权编号的条目。字段检查无法代替人工授权审核。题目内容变化需保留 id 并递增 version，旧卷保留原版本。
+执行 node build.mjs path/to/bank.json 可单独换库。默认使用题库仓 medical.json，另附独立的 demo.json 供测试，打包器仅收录状态 active、reviewed 为 true、distribution 为 approved 且有授权编号的条目。字段检查无法代替人工授权审核。题目内容变化需保留 id 并递增 version，旧卷保留原版本。
 
 获准发布后，只在 HTTPS 静态站点部署干净构建的 dist 目录，保持网址和目录稳定。建议让 sw.js 每次联网重新验证。更新时重新构建并整体替换，用户联网打开后等待更新提示，关闭所有应用窗口再打开即可。浏览器能读取整个题库，切勿打包私人或仅限内部使用的资料。
 

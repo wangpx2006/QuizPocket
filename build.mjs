@@ -2,7 +2,7 @@ import {readFileSync,writeFileSync,mkdirSync,copyFileSync} from "node:fs";
 import {createHash} from "node:crypto";
 import {pack} from "./pack.mjs";
 
-const bank=pack(JSON.parse(readFileSync(process.argv[2] || "../QuizPocket-Bank/demo.json","utf8")));
+const bank=pack(JSON.parse(readFileSync(process.argv[2] || "../QuizPocket-Bank/medical.json","utf8")));
 const files=["index.html","icon-192.png","icon-512.png","app.mjs","controls.mjs","engine.mjs","quiz.mjs","ui.mjs","manifest.webmanifest","quiz.css","shell.css"];
 mkdirSync("dist",{recursive:true});
 for(const name of files) copyFileSync("public/"+name,"dist/"+name);
