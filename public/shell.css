@@ -1,0 +1,5 @@
+.brand,.info{box-sizing:border-box;max-width:54rem;margin:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:1rem;color:var(--muted);font-size:.8rem}
+.brand a{display:flex;align-items:center;gap:10px;font-size:1.04rem;font-weight:750;text-decoration:none;color:var(--ink)}
+.brand img{border-radius:10px}
+#ready{background:#e7edff;color:#344d93;border-radius:2em;padding:5px 11px}
+.info{padding-bottom:calc(2rem + env(safe-area-inset-bottom))}
