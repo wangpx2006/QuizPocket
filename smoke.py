@@ -29,6 +29,28 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
     def click(x):t.get_by_text(x,exact=True).first.click()
     def wait(x):t.get_by_text(x,exact=True).first.wait_for()
     def layout():assert t.evaluate("document.documentElement.scrollWidth<=innerWidth")
+    for agent,guide in [("iPhone","Safari"),("Android","主屏幕"),("Desktop","Edge")]:
+        c=browser.new_context(user_agent=agent,viewport={"width":360,"height":780})
+        t=c.new_page()
+        t.goto(url+"#install")
+        t.locator("#install-help").filter(has_text=guide).wait_for(timeout=4500)
+        layout()
+        t.evaluate("""() => {
+           const event=new Event("beforeinstallprompt",{cancelable:true});
+           event.prompt=()=>{window.asked=navigator.userActivation.isActive};
+           event.userChoice=Promise.resolve({outcome:"dismissed"});
+           dispatchEvent(event);
+        }""")
+        click("立即安装")
+        assert t.evaluate("window.asked")
+        t.locator("#install-help").filter(has_text=guide).wait_for()
+        t.evaluate("dispatchEvent(new Event('appinstalled'))")
+        t.locator("#install-help").filter(has_text="已安装").wait_for()
+        click("直接开始刷题")
+        t.locator(".q-review").wait_for()
+        t.locator("#install").wait_for(state="hidden",timeout=4500)
+        c.close()
+    print("Install guidance and simulated browser events OK")
     questions=json.loads((root/"bank.json").read_text(encoding="utf8"))["questions"]
     courses=list(dict.fromkeys(q["subject"] for q in questions))
     for i,width in enumerate((360,393,1280)):

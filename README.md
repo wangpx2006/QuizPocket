@@ -1,5 +1,9 @@
 # 口袋刷题 QuizPocket
 
+[![一键安装口袋刷题](install.svg)](https://wangpx2006.github.io/QuizPocket/#install)
+
+点上方按钮进入安装页，按浏览器提示确认。若旧版提示有更新，请关闭所有口袋刷题窗口后再点一次。
+
 手机和电脑都能用的离线刷题 PWA。无账号、后台、AI 服务或第三方运行依赖。当前版本内置 3431 道题和解析，涵盖病理学、病理生理学和药理学共 82 章。仅供课程复习。
 
 [直接打开口袋刷题](https://wangpx2006.github.io/QuizPocket/)  |  [独立题库](https://github.com/wangpx2006/QuizPocket-Bank)

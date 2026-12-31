@@ -16,6 +16,12 @@
 <body>
 <header class="brand"><a href="#quiz"><img src="./icon-192.png" width="34" height="34" alt="">口袋刷题</a>
 <span role="status" id="ready">正在准备离线资源</span></header>
+<section id="install" aria-labelledby="install-title" hidden>
+  <h1 id="install-title">安装口袋刷题</h1>
+  <p id="install-help" role="status"></p>
+  <div><button id="install-now" class="wb-primary" hidden>立即安装</button>
+  <a class="wb-link" href="#quiz">直接开始刷题</a></div>
+</section>
 <main id="app"><p>正在打开本机题库…</p></main>
-<footer class="info"><span id="edition"></span><span>记录仅保存在此浏览器</span></footer>
+<footer class="info"><a class="wb-link" id="install-link" href="#install">安装应用</a><span id="edition"></span><span>记录仅保存在此浏览器</span></footer>
 </body></html>

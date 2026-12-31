@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="48" viewBox="0 0 232 48" role="img" aria-label="一键安装口袋刷题">
+  <rect width="232" height="48" rx="10" fill="#304eab"/>
+  <path d="M29 13v15m-6-6 6 6 6-6m-15 6v6h18v-6" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="53" y="31" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="white">一键安装口袋刷题</text>
+</svg>
