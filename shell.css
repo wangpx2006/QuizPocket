@@ -3,3 +3,10 @@
 .brand img{border-radius:10px}
 #ready{background:#e7edff;color:#344d93;border-radius:2em;padding:5px 11px}
 .info{padding-bottom:calc(2rem + env(safe-area-inset-bottom))}
+#install{margin:0 auto 1rem;width:calc(100% - 2rem);max-width:52rem;padding:1.25rem;box-sizing:border-box;border-radius:1rem;background:#e9edff;color:#23335f}
+#install h1{font-size:1.2rem;margin:0}
+#install p{margin:.6rem 0 1rem;line-height:1.65}
+#install div{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+#install .wb-primary{background:#304eab}
+#install a{color:#304eab}
+#install [hidden],#install[hidden],#install-link[hidden]{display:none}

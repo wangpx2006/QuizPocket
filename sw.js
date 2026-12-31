@@ -1,4 +1,4 @@
-const revision="7d7ae706152109adb964",files=["index.html","icon-192.png","icon-512.png","app.mjs","controls.mjs","engine.mjs","quiz.mjs","ui.mjs","manifest.webmanifest","quiz.css","shell.css","bank.json"];
+const revision="79ca210a686d68acd5b9",files=["index.html","icon-192.png","icon-512.png","app.mjs","controls.mjs","engine.mjs","quiz.mjs","ui.mjs","manifest.webmanifest","quiz.css","shell.css","bank.json"];
 const prefix="quizpocket:"+self.registration.scope+":";
 const current=prefix+revision;
 const home=new URL("index.html",self.registration.scope).href;
